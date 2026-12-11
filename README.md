@@ -1,106 +1,218 @@
-# 🚀 GymAppAI - Yapay Zeka Destekli Yeni Nesil Fitness Ekosistemi
 
-GymAppAI, antrenmanlarınızı, beslenmenizi ve gelişiminizi takip etme şeklinizi devrimsel bir boyuta taşıyan, mobil öncelikli (PWA) kapsamlı bir fitness asistanıdır. En modern Yapay Zeka teknolojileri ile güçlendirilen bu uygulama; kişiselleştirilmiş koçluk, gelişmiş antrenman kaydı ve derinlemesine analizler sunarak zirve performansınıza ulaşmanıza yardımcı olur.
+# GymAppAI — AI-Powered Fitness Application
 
----
+GymAppAI is a mobile-first Progressive Web Application (PWA) designed for workout management, nutrition tracking, fitness analytics, and AI-powered coaching.
 
-## 🌟 Temel Özellikler
+The project explores the integration of Large Language Models (LLMs), cloud-based data management, interactive data visualization, and gamification within a fitness application.
 
-### 🤖 Yapay Zeka Koçu (Groq & Llama 3.3 Destekli)
-*   **Akıllı Program Oluşturma:** Hedefinize, ekipmanınıza ve seviyenize göre bilimsel temelli, periyotlandırılmış antrenman planları hazırlar.
-*   **Performans Analizi:** Son 4 haftalık verilerinizi analiz ederek plato (duraklama) dönemlerini tespit eder, deload veya ağırlık artırımı önerir.
-*   **Mikro Hedefler:** Motivasyonunuzu yüksek tutmak için "Bugün rekoruna +1 tekrar ekle" veya "20 dakika hafif kardiyo dene" gibi günlük hedefler belirler.
+## Live Demo
 
-### 🏋️‍♂️ Gelişmiş Antrenman Kaydı
-*   **Dinamik İdman Modları:** **Drop Set**, **AMRAP (Yapabildiğin Kadar Tekrar)** ve manuel set düzenlemelerini destekler.
-*   **Yüzen Dinlenme Sayacı:** Ekranın altında sizi takip eden akıllı sayaç, set aralarınızı yönetir ve bir sonraki set zamanı geldiğinde sizi uyarır.
-*   **XP ve Oyunlaştırma:** Her set ve tekrar için XP kazanın. Seviye atlayın, rütbe (Demir Çaylak'tan Elit Titan'a) kazanın ve başarı rozetlerini toplayın.
-
-### 🥗 Akıllı Beslenme Takibi
-*   **Günlük Makro Takibi:** Öğünlerinizi kaydedin; Kalori, Protein, Karbonhidrat ve Yağ değerlerinizi hedeflerinize göre izleyin.
-*   **AI ile Besin Tahmini:** Sadece "1 kase yulaf ve 2 yumurta" yazın ve Yapay Zekanın makro değerlerini anında tahmin etmesini sağlayın.
-*   **Görsel Özetler:** Dashboard üzerindeki widget ile günlük beslenme durumunuzu bir bakışta görün.
-
-### 📊 Derinlemesine Analiz ve Gelişim
-*   **Gelişim Grafikleri:** Haftalık hacim (Volume) tabloları ve en sevdiğiniz egzersizler için güç artış trendleri.
-*   **Kas Dengesi Radarı:** Antrenmanlarınızın kas gruplarına dağılımını gösteren interaktif radar grafiği ile zayıf bölgelerinizi tespit edin.
-*   **Vücut Takibi:** Ölçümlerinizi kaydedin ve değişimini gözlemlemek için "Öncesi/Sonrası" fotoğraflarınızı saklayın.
-
-### 📱 Premium Mobil Deneyim (PWA)
-*   **Yüklenebilir:** "Ana Ekrana Ekle" diyerek yerel bir iOS/Android uygulaması gibi kullanın.
-*   **Mağaza ve Temalar:** Kazandığınız jetonlarla premium temaların (Cyberpunk, Kan, Altın, Sakura vb.) kilidini açın.
-*   **Bulut Senkronizasyonu:** Verilerinizi Firebase kullanarak tüm cihazlarınızda güvenle yedekleyin ve eşitleyin.
+[Launch GymAppAI](https://gym-app-ai-snowy.vercel.app/)
 
 ---
 
-## 🛠️ Teknoloji Yığını
+## Key Features
 
-*   **Frontend:** React 19 (Vite)
-*   **Stil:** Modern Vanilla CSS (Glassmorphism & Neon Estetiği)
-*   **AI Motoru:** Groq API (Llama 3.3-70B)
-*   **Veritabanı ve Auth:** Firebase (Firestore / Authentication)
-*   **Animasyonlar:** Framer Motion & Canvas Confetti
-*   **Grafikler:** Recharts
-*   **İkonlar:** Lucide React
+### AI-Powered Fitness Coach
 
----
+Powered by Groq API and Llama 3.3 70B.
 
-## 🚀 Kurulum ve Çalıştırma
+- Personalized workout plans based on user goals, available equipment, and fitness experience.
+- Performance analysis using recent workout history.
+- Training plateau detection and recommendations for progressive overload or deload periods.
+- Personalized daily fitness goals.
+- AI-assisted nutrition and macronutrient estimation.
 
-Projeyi yerel ortamınızda çalıştırmak için şu adımları izleyin:
+### Workout Management
 
-1.  **Depoyu Klonlayın:**
-    ```bash
-    git clone https://github.com/kullanici-adiniz/GymAppAI.git
-    cd GymAppAI
-    ```
+- Workout logging and exercise tracking.
+- Drop set and AMRAP training support.
+- Manual set configuration.
+- Floating rest timer with notifications.
+- Experience points (XP), progression levels, ranks, and achievement badges.
 
-2.  **Bağımlılıkları Yükleyin:**
-    ```bash
-    npm install
-    ```
+### Nutrition Tracking
 
-3.  **Çevresel Değişkenler:**
-    Ana dizinde bir `.env` dosyası oluşturun ve bilgilerinizi ekleyin:
-    ```env
-    VITE_ADMIN_PASSWORD="admin_panel_sifreniz"
+- Daily calorie and macronutrient tracking.
+- Meal logging.
+- AI-assisted nutritional value estimation from natural language input.
+- Daily nutrition summaries integrated into the dashboard.
 
-    # Firebase Yapılandırması
-    VITE_FIREBASE_API_KEY="..."
-    VITE_FIREBASE_AUTH_DOMAIN="..."
-    VITE_FIREBASE_PROJECT_ID="..."
-    VITE_FIREBASE_STORAGE_BUCKET="..."
-    VITE_FIREBASE_MESSAGING_SENDER_ID="..."
-    VITE_FIREBASE_APP_ID="..."
-    ```
+### Fitness Analytics
 
-    > ⚠️ **Groq API anahtarı `.env`'de DEĞİLDİR.**
-    > Anahtar Vercel Environment Variables'da saklanır (sunucuda).
-    > Detaylar için `docs/BACKEND_DEPLOY.md` dosyasına bakın.
+- Weekly training volume visualization.
+- Exercise-specific strength progression charts.
+- Interactive muscle group distribution radar charts.
+- Body measurement tracking.
+- Before-and-after progress photo management.
 
-4.  **Geliştirici Sunucusunu Başlatın:**
-    ```bash
-    npm run dev
-    ```
-    Uygulama `http://localhost:5173` adresinde çalışacaktır.
+### Progressive Web Application
+
+- Mobile-first responsive interface.
+- Installable on supported mobile devices.
+- Firebase-based cloud synchronization.
+- Local data storage support.
+- Customizable themes and reward-based personalization.
 
 ---
 
-## 🛡️ Güvenlik ve Gizlilik
+## Technology Stack
 
-*   **Gizli Anahtarlar:** Groq API anahtarı istemciye **asla gönderilmez**. Vercel Edge Function içinde (sunucu tarafında) Vercel Environment Variables'dan okunur.
-*   **Auth doğrulaması:** `/api/groq` endpoint'i her istekte Firebase ID Token doğrular; giriş yapmamış kullanıcılar AI özelliklerini kullanamaz.
-*   **Rate Limiting:** Kullanıcı başına dakikada 10 istek sınırı (kötüye kullanıma karşı).
-*   **Admin Güvenliği:** Geliştirici araçları, çift tıklama jesti ve güvenli şifre kontrolü ile korunmaktadır.
-*   **Yerel Öncelikli Veri:** Uygulama, bulut hesabı olmasa dahi verilerinize erişebilmeniz için LocalStorage kullanır.
-*   **Deploy:** Backend + frontend beraber Vercel'e deploy olur. Detaylar için `docs/BACKEND_DEPLOY.md`.
+| Category | Technologies |
+|---|---|
+| Frontend | React 19, JavaScript, Vite |
+| Styling | CSS, Glassmorphism |
+| Artificial Intelligence | Groq API, Llama 3.3 70B |
+| Authentication | Firebase Authentication |
+| Database | Cloud Firestore |
+| Local Storage | Web Storage API |
+| Backend | Vercel Edge Functions |
+| Data Visualization | Recharts |
+| Animations | Framer Motion, Canvas Confetti |
+| Icons | Lucide React |
+| Deployment | Vercel |
 
 ---
 
-## 📝 Lisans
+## System Architecture
 
-Bu proje MIT Lisansı altında lisanslanmıştır.
+The application integrates a React-based frontend with Firebase services and a server-side AI API layer.
+
+```mermaid
+flowchart TD
+    A[User] --> B[React PWA]
+    B --> C[Firebase Authentication]
+    B --> D[Cloud Firestore]
+    B --> E[LocalStorage]
+    B --> F[Vercel API Endpoint]
+    F --> G[Firebase ID Token Validation]
+    G --> H[Groq API]
+    H --> I[Llama 3.3 70B]
+```
+
+### AI Integration Workflow
+
+1. The user submits a request through the application.
+2. The frontend sends the request to the server-side API endpoint.
+3. The endpoint validates the user's Firebase authentication token.
+4. The validated request is forwarded to the Groq API.
+5. The generated response is returned to the application.
+
+This architecture is designed to separate AI service credentials from client-side application code.
 
 ---
 
+## Getting Started
 
+### Prerequisites
+
+- Node.js
+- npm
+- Git
+- Firebase project
+- Groq API account for AI functionality
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/YukselTerlemezoglu/GymAppAI.git
+cd GymAppAI
+```
+
+### 2. Install Dependencies
+
+```bash
+npm install
+```
+
+### 3. Configure Environment Variables
+
+Create a `.env` file in the root directory and configure the following variables:
+
+```env
+VITE_ADMIN_PASSWORD="your_admin_password"
+
+# Firebase Configuration
+VITE_FIREBASE_API_KEY="your_api_key"
+VITE_FIREBASE_AUTH_DOMAIN="your_auth_domain"
+VITE_FIREBASE_PROJECT_ID="your_project_id"
+VITE_FIREBASE_STORAGE_BUCKET="your_storage_bucket"
+VITE_FIREBASE_MESSAGING_SENDER_ID="your_sender_id"
+VITE_FIREBASE_APP_ID="your_app_id"
+```
+
+The Groq API key must be configured as a server-side environment variable in Vercel rather than exposed through the frontend.
+
+See [Backend Deployment Documentation](docs/BACKEND_DEPLOY.md) for additional configuration details.
+
+### 4. Start the Development Server
+
+```bash
+npm run dev
+```
+
+Open the following address in your browser:
+
+```text
+http://localhost:5173
+```
+
+The frontend development server can be started locally. AI functionality also requires access to the configured backend API.
+
+---
+
+## Security and Privacy
+
+The project includes the following security-related mechanisms:
+
+- Server-side management of Groq API credentials.
+- Firebase ID token validation for AI API requests.
+- Per-user rate limiting of 10 requests per minute.
+- Firebase Authentication for user account management.
+- LocalStorage support for locally stored application data.
+- Separation of frontend configuration and server-side AI credentials.
+
+Client-side environment variables prefixed with `VITE_` are publicly accessible in the compiled application. They must not contain production secrets or be relied upon as a secure authorization mechanism.
+
+Production deployments should use appropriate server-side authorization, Firebase Security Rules, and secure credential management.
+
+---
+
+## Technical Focus
+
+This project demonstrates practical experience with:
+
+- LLM-powered application development.
+- External API integration.
+- Component-based frontend development.
+- Authentication and cloud database integration.
+- Server-side API endpoints.
+- Data visualization.
+- Progressive Web Application development.
+- Cloud deployment and environment configuration.
+- Mobile-first user interface design.
+
+---
+
+## Limitations
+
+AI-generated fitness recommendations and nutritional estimates may contain inaccuracies. The application is intended for general fitness assistance and is not a substitute for professional medical, nutritional, or fitness advice.
+
+---
+
+## License
+
+This project is licensed under the MIT License.
+
+---
+
+## Author
+
+**Yüksel Terlemezoğlu**
+
+Computer Engineering Student at Yozgat Bozok University.
+
+Interested in Artificial Intelligence, Backend Development, and Software Engineering.
+
+- [GitHub](https://github.com/YukselTerlemezoglu)
+- [LinkedIn](https://www.linkedin.com/in/yukselt/)
